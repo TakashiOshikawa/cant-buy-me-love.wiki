@@ -21,7 +21,10 @@ oil server -h=0.0.0.0 -p=8080
 cant-buy-me-love/fuel/app/config/config.php
 ```
 
-
 <br>
 
+##ルーティングファイルのディレクトリ
 
+```
+cant-buy-me-love/fuel/app/config/routes.php
+```
