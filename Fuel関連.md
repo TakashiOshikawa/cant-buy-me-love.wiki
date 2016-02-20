@@ -1,4 +1,10 @@
 
+##FuelPHPの機能作成時の感覚的な流れ
+
+```
+1. cant-buy-me-love/fuel/app/classes/controller/以下にファイル作成(クラス名の小文字.php 例 user.php)
+```
+
 ##FuelPHPのバージョン確認
 
 ```
