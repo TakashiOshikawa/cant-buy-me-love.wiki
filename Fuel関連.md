@@ -21,6 +21,15 @@ oil server -h=0.0.0.0 -p=8080
 cant-buy-me-love/fuel/app/config/config.php
 ```
 
+行った設定
+
+```
+1. 'index_file'         => false
+2. 'language'           => 'ja'
+3. 'encoding'           => 'UTF-8'
+4. 'default_timezone'   => 'Asia/Tokyo'
+```
+
 <br>
 
 ##ルーティングファイルのディレクトリ
