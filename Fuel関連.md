@@ -28,6 +28,7 @@ cant-buy-me-love/fuel/app/config/config.php
 2. 'language'           => 'ja'
 3. 'encoding'           => 'UTF-8'
 4. 'default_timezone'   => 'Asia/Tokyo'
+5. 'profiling'          => true
 ```
 
 <br>
